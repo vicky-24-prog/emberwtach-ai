@@ -1,0 +1,30 @@
+name: verify
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    env:
+      MPLBACKEND: Agg
+      NO_ALBUMENTATIONS_UPDATE: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: |
+          pip install torch==2.8.0 torchvision==0.23.0 --index-url https://download.pytorch.org/whl/cpu
+          pip install -r backend/requirements.txt
+          python -m pytest ml/tests
+          docker compose config --quiet
+      - run: |
+          python -m uvicorn backend.app.main:app &
+          cd frontend
+          npm ci
+          npm run build
+          npx playwright install --with-deps chromium
+          npm run dev &
+          sleep 5
+          CHROME_CHANNEL=chromium npm test

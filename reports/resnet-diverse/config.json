@@ -1,0 +1,27 @@
+{
+  "name": "resnet-diverse",
+  "architecture": "resnet18",
+  "epochs": 4,
+  "batch": 12,
+  "size": 96,
+  "lr": 0.0003,
+  "patience": 3,
+  "seed": 42,
+  "focal": 0,
+  "binary": true,
+  "pretrained": true,
+  "limit": 300,
+  "threads": 2,
+  "dataset": "GWFP v4 source-balanced smoke development",
+  "manifest_sha256": "0fb4660a09ecaad4d07fe7c427bd70a4a5f3929cf6b200cdf7f0f0af38b1cfd3",
+  "classes": [
+    "negative",
+    "evidence"
+  ],
+  "temperature": 3.3635856610148562,
+  "device": "cpu",
+  "training_samples": 143,
+  "duration_s": 40.62,
+  "hardware": "Intel64 Family 6 Model 140 Stepping 1, GenuineIntel",
+  "torch_version": "2.8.0+cpu"
+}

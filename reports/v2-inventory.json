@@ -1,0 +1,258 @@
+{
+  "pinned": 4,
+  "current": 4,
+  "license": "CC BY-NC-SA 4.0",
+  "bytes": 59616234114,
+  "extensions": {
+    ".jpg": 34706,
+    ".png": 123127,
+    ".mp4": 321,
+    ".mov": 13,
+    ".avi": 48,
+    ".wmv": 1
+  },
+  "folders_match": true,
+  "matching_counts": true,
+  "samples": [
+    {
+      "source": "GWFP Images Classes/GWFP Images Classes/Fog/Fog Images/pexels-kelly-lacy-5669749 (1080p)_frame_54_block_1_3.png",
+      "crc": 1701525779,
+      "path": "datasets/probe/test/Fog Images/pexels-kelly-lacy-5669749 (1080p)_frame_54_block_1_3.png"
+    },
+    {
+      "source": "GWFP Images Classes/GWFP Images Classes/Fog/Fog Images/pexels-kelly-lacy-5669749 (1080p)_frame_54_block_1_4.png",
+      "crc": 3989193612,
+      "path": "datasets/probe/test/Fog Images/pexels-kelly-lacy-5669749 (1080p)_frame_54_block_1_4.png"
+    },
+    {
+      "source": "GWFP Images Classes/GWFP Images Classes/Fog/Fog Images/pexels-kelly-lacy-5669749 (1080p)_frame_54_block_1_5.png",
+      "crc": 3714300760,
+      "path": "datasets/probe/test/Fog Images/pexels-kelly-lacy-5669749 (1080p)_frame_54_block_1_5.png"
+    },
+    {
+      "source": "GWFP Images Classes/GWFP Images Classes/Fog/Fog Images/pexels-kelly-lacy-5669749 (1080p)_frame_54_block_1_6.png",
+      "crc": 717002737,
+      "path": "datasets/probe/test/Fog Images/pexels-kelly-lacy-5669749 (1080p)_frame_54_block_1_6.png"
+    },
+    {
+      "source": "GWFP Images Classes/GWFP Images Classes/Fog/Fog Images/pexels-kelly-lacy-5669749 (1080p)_frame_55_block_1_4.png",
+      "crc": 3064286364,
+      "path": "datasets/probe/test/Fog Images/pexels-kelly-lacy-5669749 (1080p)_frame_55_block_1_4.png"
+    },
+    {
+      "source": "GWFP Images Classes/GWFP Images Classes/Fog/Fog Images/pexels-kelly-lacy-5669749 (1080p)_frame_55_block_1_5.png",
+      "crc": 1297262019,
+      "path": "datasets/probe/test/Fog Images/pexels-kelly-lacy-5669749 (1080p)_frame_55_block_1_5.png"
+    },
+    {
+      "source": "GWFP Images Classes/GWFP Images Classes/Fog/Fog Images/pexels-kelly-lacy-5669749 (1080p)_frame_55_block_1_6.png",
+      "crc": 90521224,
+      "path": "datasets/probe/test/Fog Images/pexels-kelly-lacy-5669749 (1080p)_frame_55_block_1_6.png"
+    },
+    {
+      "source": "GWFP Images Classes/GWFP Images Classes/Fog/Fog Images/pexels-kelly-lacy-5669749 (1080p)_frame_55_block_1_7.png",
+      "crc": 2649024943,
+      "path": "datasets/probe/test/Fog Images/pexels-kelly-lacy-5669749 (1080p)_frame_55_block_1_7.png"
+    },
+    {
+      "source": "GWFP Images Classes/GWFP Images Classes/Fog/Fog Images/pexels-kelly-lacy-5669749 (1080p)_frame_56_block_1_4.png",
+      "crc": 2364163753,
+      "path": "datasets/probe/test/Fog Images/pexels-kelly-lacy-5669749 (1080p)_frame_56_block_1_4.png"
+    },
+    {
+      "source": "GWFP Images Classes/GWFP Images Classes/Fog/Fog Images/pexels-kelly-lacy-5669749 (1080p)_frame_56_block_1_5.png",
+      "crc": 2282113483,
+      "path": "datasets/probe/test/Fog Images/pexels-kelly-lacy-5669749 (1080p)_frame_56_block_1_5.png"
+    },
+    {
+      "source": "GWFP Images Classes/GWFP Images Classes/Fog/Fog Images/pexels-kelly-lacy-5669749 (1080p)_frame_56_block_1_6.png",
+      "crc": 3867584867,
+      "path": "datasets/probe/test/Fog Images/pexels-kelly-lacy-5669749 (1080p)_frame_56_block_1_6.png"
+    },
+    {
+      "source": "GWFP Images Classes/GWFP Images Classes/Fog/Fog Images/pexels-kelly-lacy-5669749 (1080p)_frame_56_block_1_7.png",
+      "crc": 220320231,
+      "path": "datasets/probe/test/Fog Images/pexels-kelly-lacy-5669749 (1080p)_frame_56_block_1_7.png"
+    },
+    {
+      "source": "GWFP Training and Evaluation Splits/GWFP Training and Evaluation Splits/validation/Negative samples/000436 (4).png",
+      "crc": 676672611,
+      "path": "datasets/probe/test/Negative samples/000436 (4).png"
+    },
+    {
+      "source": "GWFP Training and Evaluation Splits/GWFP Training and Evaluation Splits/validation/Negative samples/000436 (5).png",
+      "crc": 1252278606,
+      "path": "datasets/probe/test/Negative samples/000436 (5).png"
+    },
+    {
+      "source": "GWFP Training and Evaluation Splits/GWFP Training and Evaluation Splits/validation/Negative samples/000436 (6).png",
+      "crc": 2941678405,
+      "path": "datasets/probe/test/Negative samples/000436 (6).png"
+    },
+    {
+      "source": "GWFP Training and Evaluation Splits/GWFP Training and Evaluation Splits/validation/Negative samples/000436 (7).png",
+      "crc": 96023548,
+      "path": "datasets/probe/test/Negative samples/000436 (7).png"
+    },
+    {
+      "source": "GWFP Training and Evaluation Splits/GWFP Training and Evaluation Splits/validation/Negative samples/000436 (8).png",
+      "crc": 3479154275,
+      "path": "datasets/probe/test/Negative samples/000436 (8).png"
+    },
+    {
+      "source": "GWFP Training and Evaluation Splits/GWFP Training and Evaluation Splits/validation/Negative samples/000436.png",
+      "crc": 928329174,
+      "path": "datasets/probe/test/Negative samples/000436.png"
+    },
+    {
+      "source": "GWFP Training and Evaluation Splits/GWFP Training and Evaluation Splits/validation/Negative samples/000437 (2).png",
+      "crc": 1285622325,
+      "path": "datasets/probe/test/Negative samples/000437 (2).png"
+    },
+    {
+      "source": "GWFP Training and Evaluation Splits/GWFP Training and Evaluation Splits/validation/Negative samples/000437 (3).png",
+      "crc": 2099499953,
+      "path": "datasets/probe/test/Negative samples/000437 (3).png"
+    },
+    {
+      "source": "GWFP Training and Evaluation Splits/GWFP Training and Evaluation Splits/validation/Negative samples/000437 (4).png",
+      "crc": 1994390086,
+      "path": "datasets/probe/test/Negative samples/000437 (4).png"
+    },
+    {
+      "source": "GWFP Training and Evaluation Splits/GWFP Training and Evaluation Splits/validation/Negative samples/000437 (5).png",
+      "crc": 3026489500,
+      "path": "datasets/probe/test/Negative samples/000437 (5).png"
+    },
+    {
+      "source": "GWFP Training and Evaluation Splits/GWFP Training and Evaluation Splits/validation/Negative samples/000437 (6).png",
+      "crc": 3967400208,
+      "path": "datasets/probe/test/Negative samples/000437 (6).png"
+    },
+    {
+      "source": "GWFP Training and Evaluation Splits/GWFP Training and Evaluation Splits/validation/Negative samples/000437 (7).png",
+      "crc": 1858253117,
+      "path": "datasets/probe/test/Negative samples/000437 (7).png"
+    },
+    {
+      "source": "GWFP Training and Evaluation Splits/GWFP Training and Evaluation Splits/validation/Smoke/20131005_DeLuz_Fire_qB9h-1OiDSA_137_frame_175_block_1_7.png",
+      "crc": 2544493612,
+      "path": "datasets/probe/test/Smoke/20131005_DeLuz_Fire_qB9h-1OiDSA_137_frame_175_block_1_7.png"
+    },
+    {
+      "source": "GWFP Training and Evaluation Splits/GWFP Training and Evaluation Splits/validation/Smoke/20131005_DeLuz_Fire_qB9h-1OiDSA_137_frame_175_block_1_8.png",
+      "crc": 4292666111,
+      "path": "datasets/probe/test/Smoke/20131005_DeLuz_Fire_qB9h-1OiDSA_137_frame_175_block_1_8.png"
+    },
+    {
+      "source": "GWFP Training and Evaluation Splits/GWFP Training and Evaluation Splits/validation/Smoke/20131005_DeLuz_Fire_qB9h-1OiDSA_137_frame_175_block_2_4.png",
+      "crc": 2355243370,
+      "path": "datasets/probe/test/Smoke/20131005_DeLuz_Fire_qB9h-1OiDSA_137_frame_175_block_2_4.png"
+    },
+    {
+      "source": "GWFP Training and Evaluation Splits/GWFP Training and Evaluation Splits/validation/Smoke/20131005_DeLuz_Fire_qB9h-1OiDSA_137_frame_175_block_2_5.png",
+      "crc": 3630843143,
+      "path": "datasets/probe/test/Smoke/20131005_DeLuz_Fire_qB9h-1OiDSA_137_frame_175_block_2_5.png"
+    },
+    {
+      "source": "GWFP Training and Evaluation Splits/GWFP Training and Evaluation Splits/validation/Smoke/20131005_DeLuz_Fire_qB9h-1OiDSA_137_frame_175_block_2_8.png",
+      "crc": 3311192028,
+      "path": "datasets/probe/test/Smoke/20131005_DeLuz_Fire_qB9h-1OiDSA_137_frame_175_block_2_8.png"
+    },
+    {
+      "source": "GWFP Training and Evaluation Splits/GWFP Training and Evaluation Splits/validation/Smoke/20131005_DeLuz_Fire_qB9h-1OiDSA_137_frame_176_block_0_3.png",
+      "crc": 2071107721,
+      "path": "datasets/probe/test/Smoke/20131005_DeLuz_Fire_qB9h-1OiDSA_137_frame_176_block_0_3.png"
+    },
+    {
+      "source": "GWFP Training and Evaluation Splits/GWFP Training and Evaluation Splits/validation/Smoke/20131005_DeLuz_Fire_qB9h-1OiDSA_137_frame_176_block_0_4.png",
+      "crc": 689947517,
+      "path": "datasets/probe/test/Smoke/20131005_DeLuz_Fire_qB9h-1OiDSA_137_frame_176_block_0_4.png"
+    },
+    {
+      "source": "GWFP Training and Evaluation Splits/GWFP Training and Evaluation Splits/validation/Smoke/20131005_DeLuz_Fire_qB9h-1OiDSA_137_frame_176_block_0_5.png",
+      "crc": 3774951212,
+      "path": "datasets/probe/test/Smoke/20131005_DeLuz_Fire_qB9h-1OiDSA_137_frame_176_block_0_5.png"
+    },
+    {
+      "source": "GWFP Training and Evaluation Splits/GWFP Training and Evaluation Splits/validation/Smoke/20131005_DeLuz_Fire_qB9h-1OiDSA_137_frame_176_block_0_6.png",
+      "crc": 4239823691,
+      "path": "datasets/probe/test/Smoke/20131005_DeLuz_Fire_qB9h-1OiDSA_137_frame_176_block_0_6.png"
+    },
+    {
+      "source": "GWFP Training and Evaluation Splits/GWFP Training and Evaluation Splits/validation/Smoke/20131005_DeLuz_Fire_qB9h-1OiDSA_137_frame_176_block_0_7.png",
+      "crc": 1192667817,
+      "path": "datasets/probe/test/Smoke/20131005_DeLuz_Fire_qB9h-1OiDSA_137_frame_176_block_0_7.png"
+    },
+    {
+      "source": "GWFP Training and Evaluation Splits/GWFP Training and Evaluation Splits/validation/Smoke/20131005_DeLuz_Fire_qB9h-1OiDSA_137_frame_176_block_0_8.png",
+      "crc": 2971560566,
+      "path": "datasets/probe/test/Smoke/20131005_DeLuz_Fire_qB9h-1OiDSA_137_frame_176_block_0_8.png"
+    },
+    {
+      "source": "GWFP Training and Evaluation Splits/GWFP Training and Evaluation Splits/validation/Smoke/20131005_DeLuz_Fire_qB9h-1OiDSA_137_frame_176_block_1_3.png",
+      "crc": 4274259949,
+      "path": "datasets/probe/test/Smoke/20131005_DeLuz_Fire_qB9h-1OiDSA_137_frame_176_block_1_3.png"
+    },
+    {
+      "source": "GWFP Training and Evaluation Splits/GWFP Training and Evaluation Splits/validation/Fire Flame/fire057.png",
+      "crc": 193387937,
+      "path": "datasets/probe/test/Fire Flame/fire057.png"
+    },
+    {
+      "source": "GWFP Training and Evaluation Splits/GWFP Training and Evaluation Splits/validation/Fire Flame/fire058.png",
+      "crc": 2610160606,
+      "path": "datasets/probe/test/Fire Flame/fire058.png"
+    },
+    {
+      "source": "GWFP Training and Evaluation Splits/GWFP Training and Evaluation Splits/validation/Fire Flame/fire059.png",
+      "crc": 4139072843,
+      "path": "datasets/probe/test/Fire Flame/fire059.png"
+    },
+    {
+      "source": "GWFP Training and Evaluation Splits/GWFP Training and Evaluation Splits/validation/Fire Flame/fire060.png",
+      "crc": 303082881,
+      "path": "datasets/probe/test/Fire Flame/fire060.png"
+    },
+    {
+      "source": "GWFP Training and Evaluation Splits/GWFP Training and Evaluation Splits/validation/Fire Flame/fire061.png",
+      "crc": 3555682058,
+      "path": "datasets/probe/test/Fire Flame/fire061.png"
+    },
+    {
+      "source": "GWFP Training and Evaluation Splits/GWFP Training and Evaluation Splits/validation/Fire Flame/fire062.png",
+      "crc": 2674176706,
+      "path": "datasets/probe/test/Fire Flame/fire062.png"
+    },
+    {
+      "source": "GWFP Training and Evaluation Splits/GWFP Training and Evaluation Splits/validation/Fire Flame/fire063.png",
+      "crc": 2897605551,
+      "path": "datasets/probe/test/Fire Flame/fire063.png"
+    },
+    {
+      "source": "GWFP Training and Evaluation Splits/GWFP Training and Evaluation Splits/validation/Fire Flame/fire064.png",
+      "crc": 3188368003,
+      "path": "datasets/probe/test/Fire Flame/fire064.png"
+    },
+    {
+      "source": "GWFP Training and Evaluation Splits/GWFP Training and Evaluation Splits/validation/Fire Flame/fire065.png",
+      "crc": 3553253793,
+      "path": "datasets/probe/test/Fire Flame/fire065.png"
+    },
+    {
+      "source": "GWFP Training and Evaluation Splits/GWFP Training and Evaluation Splits/validation/Fire Flame/fire066.png",
+      "crc": 2721649236,
+      "path": "datasets/probe/test/Fire Flame/fire066.png"
+    },
+    {
+      "source": "GWFP Training and Evaluation Splits/GWFP Training and Evaluation Splits/validation/Fire Flame/fire067.png",
+      "crc": 117038573,
+      "path": "datasets/probe/test/Fire Flame/fire067.png"
+    },
+    {
+      "source": "GWFP Training and Evaluation Splits/GWFP Training and Evaluation Splits/validation/Fire Flame/fire068.png",
+      "crc": 1370245085,
+      "path": "datasets/probe/test/Fire Flame/fire068.png"
+    }
+  ]
+}

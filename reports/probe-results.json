@@ -1,0 +1,524 @@
+{
+  "selected": "resnet-dev",
+  "operating_point": {
+    "n": 54,
+    "threshold": 0.22,
+    "accuracy": 0.9814814814814815,
+    "macro_f1": 0.9788649706457926,
+    "matrix": [
+      [
+        17,
+        1
+      ],
+      [
+        0,
+        36
+      ]
+    ],
+    "categories": {
+      "flame": {
+        "n": 18,
+        "errors": 0,
+        "mean_score": 0.8352559871143765,
+        "positive_rate": 1.0
+      },
+      "negative": {
+        "n": 18,
+        "errors": 1,
+        "mean_score": 0.052342655395881996,
+        "positive_rate": 0.05555555555555555
+      },
+      "smoke": {
+        "n": 18,
+        "errors": 0,
+        "mean_score": 0.37683159278498757,
+        "positive_rate": 1.0
+      }
+    }
+  },
+  "probe": {
+    "n": 48,
+    "threshold": 0.22,
+    "accuracy": 0.7291666666666666,
+    "macro_f1": 0.7077283372365339,
+    "matrix": [
+      [
+        11,
+        13
+      ],
+      [
+        0,
+        24
+      ]
+    ],
+    "categories": {
+      "flame": {
+        "n": 12,
+        "errors": 0,
+        "mean_score": 0.850221703449885,
+        "positive_rate": 1.0
+      },
+      "fog": {
+        "n": 12,
+        "errors": 12,
+        "mean_score": 0.7806466817855835,
+        "positive_rate": 1.0
+      },
+      "negative": {
+        "n": 12,
+        "errors": 1,
+        "mean_score": 0.05400012018314252,
+        "positive_rate": 0.08333333333333333
+      },
+      "smoke": {
+        "n": 12,
+        "errors": 0,
+        "mean_score": 0.7902417828639349,
+        "positive_rate": 1.0
+      }
+    },
+    "excluded": 0,
+    "examples": [
+      {
+        "index": 0,
+        "label": "flame",
+        "actual": 1,
+        "predicted": 1,
+        "score": 0.8991057276725769
+      },
+      {
+        "index": 1,
+        "label": "flame",
+        "actual": 1,
+        "predicted": 1,
+        "score": 0.7575680017471313
+      },
+      {
+        "index": 2,
+        "label": "flame",
+        "actual": 1,
+        "predicted": 1,
+        "score": 0.7545345425605774
+      },
+      {
+        "index": 3,
+        "label": "flame",
+        "actual": 1,
+        "predicted": 1,
+        "score": 0.8797828555107117
+      },
+      {
+        "index": 4,
+        "label": "flame",
+        "actual": 1,
+        "predicted": 1,
+        "score": 0.8358294367790222
+      },
+      {
+        "index": 5,
+        "label": "flame",
+        "actual": 1,
+        "predicted": 1,
+        "score": 0.8906925320625305
+      },
+      {
+        "index": 6,
+        "label": "flame",
+        "actual": 1,
+        "predicted": 1,
+        "score": 0.8466730713844299
+      },
+      {
+        "index": 7,
+        "label": "flame",
+        "actual": 1,
+        "predicted": 1,
+        "score": 0.9645488262176514
+      },
+      {
+        "index": 8,
+        "label": "flame",
+        "actual": 1,
+        "predicted": 1,
+        "score": 0.8661912083625793
+      },
+      {
+        "index": 9,
+        "label": "flame",
+        "actual": 1,
+        "predicted": 1,
+        "score": 0.8667784333229065
+      },
+      {
+        "index": 10,
+        "label": "flame",
+        "actual": 1,
+        "predicted": 1,
+        "score": 0.7957040667533875
+      },
+      {
+        "index": 11,
+        "label": "flame",
+        "actual": 1,
+        "predicted": 1,
+        "score": 0.845251739025116
+      },
+      {
+        "index": 12,
+        "label": "fog",
+        "actual": 0,
+        "predicted": 1,
+        "score": 0.79582279920578
+      },
+      {
+        "index": 13,
+        "label": "fog",
+        "actual": 0,
+        "predicted": 1,
+        "score": 0.7967751622200012
+      },
+      {
+        "index": 14,
+        "label": "fog",
+        "actual": 0,
+        "predicted": 1,
+        "score": 0.8008448481559753
+      },
+      {
+        "index": 15,
+        "label": "fog",
+        "actual": 0,
+        "predicted": 1,
+        "score": 0.7419403195381165
+      },
+      {
+        "index": 16,
+        "label": "fog",
+        "actual": 0,
+        "predicted": 1,
+        "score": 0.8111890554428101
+      },
+      {
+        "index": 17,
+        "label": "fog",
+        "actual": 0,
+        "predicted": 1,
+        "score": 0.7945622801780701
+      },
+      {
+        "index": 18,
+        "label": "fog",
+        "actual": 0,
+        "predicted": 1,
+        "score": 0.7359697222709656
+      },
+      {
+        "index": 19,
+        "label": "fog",
+        "actual": 0,
+        "predicted": 1,
+        "score": 0.7805691957473755
+      },
+      {
+        "index": 20,
+        "label": "fog",
+        "actual": 0,
+        "predicted": 1,
+        "score": 0.8071159720420837
+      },
+      {
+        "index": 21,
+        "label": "fog",
+        "actual": 0,
+        "predicted": 1,
+        "score": 0.7800929546356201
+      },
+      {
+        "index": 22,
+        "label": "fog",
+        "actual": 0,
+        "predicted": 1,
+        "score": 0.7393819689750671
+      },
+      {
+        "index": 23,
+        "label": "fog",
+        "actual": 0,
+        "predicted": 1,
+        "score": 0.7834959030151367
+      },
+      {
+        "index": 24,
+        "label": "negative",
+        "actual": 0,
+        "predicted": 0,
+        "score": 0.012094755657017231
+      },
+      {
+        "index": 25,
+        "label": "negative",
+        "actual": 0,
+        "predicted": 0,
+        "score": 0.004715029150247574
+      },
+      {
+        "index": 26,
+        "label": "negative",
+        "actual": 0,
+        "predicted": 0,
+        "score": 0.15118688344955444
+      },
+      {
+        "index": 27,
+        "label": "negative",
+        "actual": 0,
+        "predicted": 0,
+        "score": 0.006443332880735397
+      },
+      {
+        "index": 28,
+        "label": "negative",
+        "actual": 0,
+        "predicted": 0,
+        "score": 0.05666955187916756
+      },
+      {
+        "index": 29,
+        "label": "negative",
+        "actual": 0,
+        "predicted": 0,
+        "score": 0.14391398429870605
+      },
+      {
+        "index": 30,
+        "label": "negative",
+        "actual": 0,
+        "predicted": 0,
+        "score": 0.019384216517210007
+      },
+      {
+        "index": 31,
+        "label": "negative",
+        "actual": 0,
+        "predicted": 0,
+        "score": 0.009474576450884342
+      },
+      {
+        "index": 32,
+        "label": "negative",
+        "actual": 0,
+        "predicted": 0,
+        "score": 0.012095729820430279
+      },
+      {
+        "index": 33,
+        "label": "negative",
+        "actual": 0,
+        "predicted": 0,
+        "score": 0.0047762468457221985
+      },
+      {
+        "index": 34,
+        "label": "negative",
+        "actual": 0,
+        "predicted": 1,
+        "score": 0.22022877633571625
+      },
+      {
+        "index": 35,
+        "label": "negative",
+        "actual": 0,
+        "predicted": 0,
+        "score": 0.007018358912318945
+      },
+      {
+        "index": 36,
+        "label": "smoke",
+        "actual": 1,
+        "predicted": 1,
+        "score": 0.7703508734703064
+      },
+      {
+        "index": 37,
+        "label": "smoke",
+        "actual": 1,
+        "predicted": 1,
+        "score": 0.7668132781982422
+      },
+      {
+        "index": 38,
+        "label": "smoke",
+        "actual": 1,
+        "predicted": 1,
+        "score": 0.8240661025047302
+      },
+      {
+        "index": 39,
+        "label": "smoke",
+        "actual": 1,
+        "predicted": 1,
+        "score": 0.7805943489074707
+      },
+      {
+        "index": 40,
+        "label": "smoke",
+        "actual": 1,
+        "predicted": 1,
+        "score": 0.8051849007606506
+      },
+      {
+        "index": 41,
+        "label": "smoke",
+        "actual": 1,
+        "predicted": 1,
+        "score": 0.7474678754806519
+      },
+      {
+        "index": 42,
+        "label": "smoke",
+        "actual": 1,
+        "predicted": 1,
+        "score": 0.7744903564453125
+      },
+      {
+        "index": 43,
+        "label": "smoke",
+        "actual": 1,
+        "predicted": 1,
+        "score": 0.7962424159049988
+      },
+      {
+        "index": 44,
+        "label": "smoke",
+        "actual": 1,
+        "predicted": 1,
+        "score": 0.830254077911377
+      },
+      {
+        "index": 45,
+        "label": "smoke",
+        "actual": 1,
+        "predicted": 1,
+        "score": 0.855111837387085
+      },
+      {
+        "index": 46,
+        "label": "smoke",
+        "actual": 1,
+        "predicted": 1,
+        "score": 0.7993753552436829
+      },
+      {
+        "index": 47,
+        "label": "smoke",
+        "actual": 1,
+        "predicted": 1,
+        "score": 0.73294997215271
+      }
+    ]
+  },
+  "pyro": {
+    "n": 11,
+    "threshold": 0.22,
+    "accuracy": 1.0,
+    "macro_f1": null,
+    "matrix": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        11
+      ]
+    ],
+    "categories": {
+      "smoke": {
+        "n": 11,
+        "errors": 0,
+        "mean_score": 0.8274169564247131,
+        "positive_rate": 1.0
+      }
+    },
+    "excluded": 0,
+    "examples": [
+      {
+        "index": 0,
+        "label": "smoke",
+        "actual": 1,
+        "predicted": 1,
+        "score": 0.7431614995002747
+      },
+      {
+        "index": 1,
+        "label": "smoke",
+        "actual": 1,
+        "predicted": 1,
+        "score": 0.7885286211967468
+      },
+      {
+        "index": 2,
+        "label": "smoke",
+        "actual": 1,
+        "predicted": 1,
+        "score": 0.7494251728057861
+      },
+      {
+        "index": 3,
+        "label": "smoke",
+        "actual": 1,
+        "predicted": 1,
+        "score": 0.8416959047317505
+      },
+      {
+        "index": 4,
+        "label": "smoke",
+        "actual": 1,
+        "predicted": 1,
+        "score": 0.8866711854934692
+      },
+      {
+        "index": 5,
+        "label": "smoke",
+        "actual": 1,
+        "predicted": 1,
+        "score": 0.884833574295044
+      },
+      {
+        "index": 6,
+        "label": "smoke",
+        "actual": 1,
+        "predicted": 1,
+        "score": 0.8793348073959351
+      },
+      {
+        "index": 7,
+        "label": "smoke",
+        "actual": 1,
+        "predicted": 1,
+        "score": 0.8784397840499878
+      },
+      {
+        "index": 8,
+        "label": "smoke",
+        "actual": 1,
+        "predicted": 1,
+        "score": 0.8331987261772156
+      },
+      {
+        "index": 9,
+        "label": "smoke",
+        "actual": 1,
+        "predicted": 1,
+        "score": 0.7855991125106812
+      },
+      {
+        "index": 10,
+        "label": "smoke",
+        "actual": 1,
+        "predicted": 1,
+        "score": 0.8306981325149536
+      }
+    ]
+  }
+}

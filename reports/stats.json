@@ -1,0 +1,21 @@
+{
+  "dataset": "gwfp",
+  "decoded": 198,
+  "duplicates": 1,
+  "near_links": 52,
+  "quarantine": 0,
+  "issues": [],
+  "missing_metadata_files": [],
+  "counts": {
+    "train": {
+      "flame": 47,
+      "negative": 48,
+      "smoke": 48
+    },
+    "val": {
+      "flame": 18,
+      "negative": 18,
+      "smoke": 18
+    }
+  }
+}

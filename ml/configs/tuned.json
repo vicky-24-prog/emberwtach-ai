@@ -1,0 +1,18 @@
+{
+  "name": "resnet-tuned",
+  "architecture": "resnet18",
+  "epochs": 4,
+  "batch": 8,
+  "size": 128,
+  "lr": 8e-05,
+  "patience": 3,
+  "seed": 42,
+  "focal": 1,
+  "binary": true,
+  "pretrained": true,
+  "limit": 0,
+  "threads": 2,
+  "freeze": false,
+  "balanced_sampler": true,
+  "dataset": "GWFP v4 development"
+}

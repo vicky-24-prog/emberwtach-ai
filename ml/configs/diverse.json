@@ -1,0 +1,16 @@
+{
+  "name": "resnet-diverse",
+  "architecture": "resnet18",
+  "epochs": 4,
+  "batch": 12,
+  "size": 96,
+  "lr": 0.0003,
+  "patience": 3,
+  "seed": 42,
+  "focal": 0,
+  "binary": true,
+  "pretrained": true,
+  "limit": 300,
+  "threads": 2,
+  "dataset": "GWFP v4 multi-source smoke development"
+}

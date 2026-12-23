@@ -1,0 +1,30 @@
+services:
+  api:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    ports: ["127.0.0.1:8000:8000"]
+    healthcheck:
+      test: ["CMD","python","-c","import urllib.request; urllib.request.urlopen('http://localhost:8000/api/health')"]
+      interval: 15s
+      timeout: 5s
+      retries: 8
+      start_period: 45s
+    environment:
+      ORIGINS: ${ORIGINS:-http://localhost:5173,http://127.0.0.1:5173}
+    volumes:
+      - ./reports:/opt/app/reports:ro
+      - ./artifacts:/opt/app/artifacts
+      - ./datasets:/opt/app/datasets:ro
+      - ./checkpoints:/opt/app/checkpoints:ro
+  web:
+    build: ./frontend
+    ports: ["127.0.0.1:5173:80"]
+    depends_on:
+      api:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD","wget","-q","-O","-","http://127.0.0.1/api/health"]
+      interval: 20s
+      timeout: 5s
+      retries: 4

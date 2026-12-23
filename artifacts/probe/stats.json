@@ -1,0 +1,17 @@
+{
+  "dataset": "probe",
+  "decoded": 48,
+  "duplicates": 0,
+  "near_links": 9,
+  "quarantine": 0,
+  "issues": [],
+  "missing_metadata_files": [],
+  "counts": {
+    "test": {
+      "flame": 12,
+      "fog": 12,
+      "negative": 12,
+      "smoke": 12
+    }
+  }
+}

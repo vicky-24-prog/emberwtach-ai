@@ -1,0 +1,55 @@
+# Python virtual environments
+.runtime/
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Node.js
+node_modules/
+frontend/dist/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Datasets
+data/
+datasets/
+
+# Model weights
+checkpoints/
+*.pt
+*.pth
+*.onnx
+*.safetensors
+
+# Large archives and backups
+*.zip
+*.tar
+*.gz
+artifacts/before-v2/
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs and temporary files
+*.log
+*.tmp
+temp/
+
+# Testing outputs
+playwright-report/
+test-results/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+artifacts/yolo-libs/

@@ -1,0 +1,29 @@
+{
+  "name": "resnet-tuned",
+  "architecture": "resnet18",
+  "epochs": 4,
+  "batch": 8,
+  "size": 128,
+  "lr": 8e-05,
+  "patience": 3,
+  "seed": 42,
+  "focal": 1,
+  "binary": true,
+  "pretrained": true,
+  "limit": 0,
+  "threads": 2,
+  "freeze": false,
+  "balanced_sampler": true,
+  "dataset": "GWFP v4 development",
+  "manifest_sha256": "6ff70272c48bcf9c25224f04b794648571ed84751309f5ac21ef52334d9171a8",
+  "classes": [
+    "negative",
+    "evidence"
+  ],
+  "temperature": 2.953652291878997,
+  "device": "cpu",
+  "training_samples": 143,
+  "duration_s": 108.2,
+  "hardware": "Intel64 Family 6 Model 140 Stepping 1, GenuineIntel",
+  "torch_version": "2.8.0+cpu"
+}

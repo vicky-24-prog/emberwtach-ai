@@ -1,0 +1,6 @@
+mlflow-skinny>=3,<4
+torchmetrics>=1.7,<2
+ultralytics>=8.3,<9
+onnx>=1.17,<2
+onnxruntime>=1.20,<2
+huggingface-hub>=0.30,<2

@@ -1,0 +1,1 @@
+{"name":"cnn-dev","architecture":"cnn","epochs":4,"batch":12,"size":96,"lr":0.002,"patience":3,"seed":42,"focal":0,"binary":true,"pretrained":false,"limit":300,"threads":2}
